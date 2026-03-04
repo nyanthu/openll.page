@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>OpenLLL - {% block title %}Home{% endblock title %}</title>
+        <link rel="stylesheet" href="style.css" />
+        <meta
+            name="keywords"
+            content="OpenLLL, OpenLowLevel, {{ status.lang }}"
+        />
+        <meta
+            property="og:title"
+            content="OpenLLL | ソフトウェア＆ゲーム開発者"
+        />
+        <meta property="og:description" content="OpenLLL" />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:image" content="/favicon2.png" />
+        <link rel="canonical" href="https://www.nyanthu.com/ja" />
+        <link rel="stylesheet" href="/static/style.css" />
+    </head>
+    <body>
+        <h1>OpenLLL</h1>
+        <p>Status: {{ status.status }}</p>
+
+        {% block content %}
+        <!-- 各ページの中身が入る -->
+        {% endblock content %}
+    </body>
+</html>
