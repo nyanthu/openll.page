@@ -18,13 +18,55 @@
         <meta name="twitter:image" content="/favicon2.png" />
         <link rel="canonical" href="https://www.nyanthu.com/ja" />
         <link rel="stylesheet" href="/static/style.css" />
+        <style>
+            .logout-button {
+                background: none;
+                border: none;
+                cursor: pointer;
+                color: var(--muted);
+                font-size: 0.95rem;
+                text-decoration: none;
+                opacity: 0.8;
+                transition: 0.15s;
+                padding: 0;
+                font-family: inherit;
+            }
+            .logout-button:hover {
+                color: var(--text);
+                opacity: 1;
+            }
+        </style>
     </head>
     <body>
-        <h1>OpenLLL</h1>
-        <p>Status: {{ status.status }}</p>
+        <header class="navbar">
+            <div class="nav-inner">
+                <a href="/ja" class="nav-title"
+                    ><div class="nav-left">
+                        <img
+                            src="/static/bar-icon.png"
+                            class="nav-logo-img"
+                            alt="Logo"
+                        /></div
+                ></a>
+                <nav class="nav-links">
+                    <a href="/ja/">Home</a><a href="/ja/sites">Sites</a
+                    ><a href="/ja/apps">Apps</a><a href="/ja/docs">Docs</a
+                    ><a href="/ja/policy">Policy</a><a href="/ja/bot">Bot</a
+                    ><a href="/ja/login">Login</a
+                    ><a href="/ja/register">Register</a>
+                </nav>
+            </div>
+        </header>
+        <main id="content">
+            <section id="home">
+                <h1>OpenLLL</h1>
+                <p>Status: {{ status.status }}</p>
 
-        {% block content %}
-        <!-- 各ページの中身が入る -->
-        {% endblock content %}
+                {% block content %}
+                <!-- 各ページの中身が入る -->
+                {% endblock content %}
+            </section>
+        </main>
+        <footer><p>© 2025 OpenLLL. 無断複写・転載を禁じます。</p></footer>
     </body>
 </html>
